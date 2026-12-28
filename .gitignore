@@ -1,0 +1,8 @@
+# Private / runtime data
+stash/
+stash.json
+screen.json
+taskbar.txt
+update.json
+*.bak
+*.png

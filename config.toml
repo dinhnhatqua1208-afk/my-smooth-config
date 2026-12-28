@@ -1,0 +1,104 @@
+[general]
+language = "vi"
+name = ""
+size = "normal"
+replace_taskbar = true
+win_key = true
+alt_tab = true
+media_keys = true
+clips_key = true
+clock = "auto"
+week_starts_monday = true
+welcomed = true
+updates = true
+
+[look]
+theme = "dark"
+glass = "wallpaper"
+tint = 0.42
+accent = ""
+font = ""
+style = "springy"
+speed = "normal"
+marquee = true
+album_colour = true
+
+[bar]
+edge = "bottom"
+order = [
+    "disk",
+    "memory",
+    "cpu",
+    "status",
+    "pill",
+    "apps",
+    "ai",
+]
+all_screens = true
+apps_on = "everywhere"
+floating_panels = true
+hide = "covered"
+reserve_space = false
+icon_size = 26.0
+magnify = true
+middle_click_closes = false
+labels = true
+disk = "free"
+hidden_apps = []
+tray_pins = []
+
+[bar.icons]
+
+[home]
+media = true
+timer = true
+stash = true
+todo = true
+notifications = true
+calendar = true
+focus_minutes = 25
+
+[weather]
+units = "celsius"
+
+[weather.town]
+name = "Thành phố Hồ Chí Minh"
+region = "Thành phố Hồ Chí Minh, Việt Nam"
+lat = 10.82302
+lon = 106.62965
+
+[search]
+engine = "google"
+files = true
+recent = true
+all_apps = true
+
+[alerts]
+do_not_disturb = false
+in_pill = true
+codes = true
+seconds = 6
+agents = "off"
+shots = true
+muted = []
+
+[games]
+step_aside = true
+exes = []
+
+[feeds]
+github = ""
+calendars = []
+clipboard = true
+
+[ai]
+t3 = true
+claude = true
+codex = true
+sources = []
+number = "fullest"
+count = "left"
+detail = "rings"
+warn = true
+
+[ai.accounts]
